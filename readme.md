@@ -13,7 +13,7 @@ The project is organized into two main parts:
 
 ## 3. Acknowledgment
 
-We gratefully acknowledge the open-source code released by the authors of the following work:
+We gratefully acknowledge the open-source code released by the authors of the following work:    
 [BCNP](https://github.com/Anish144/CausalStructureNeuralProcess)
 ```bibtex
 @article{dhir2024meta,
